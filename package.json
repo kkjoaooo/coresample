@@ -1,0 +1,16 @@
+{
+  "name": "coresample",
+  "version": "0.1.0",
+  "description": "Drill into any git repository and draw its history as a geological cross-section.",
+  "type": "module",
+  "bin": { "coresample": "bin/coresample.js" },
+  "exports": "./src/index.js",
+  "files": ["bin", "src"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/coresample.js"
+  },
+  "keywords": ["git", "git-blame", "visualization", "svg", "code-age", "history", "cli", "generative-art", "poster", "geology"],
+  "license": "MIT"
+}

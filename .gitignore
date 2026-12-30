@@ -1,0 +1,8 @@
+node_modules/
+/coresample.svg
+/coresample.html
+/coresample.json
+*.tgz
+.DS_Store
+/LANCAMENTO.md
+/publicar.ps1

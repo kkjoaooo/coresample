@@ -1,0 +1,23 @@
+name: coresample
+description: Draw your repository's history as a geological cross-section.
+branding: { icon: layers, color: yellow }
+inputs:
+  out:
+    description: Where to write the picture (.svg, .html or .json)
+    default: coresample.svg
+  theme:
+    description: day or night
+    default: day
+  max-files:
+    description: Survey a sample above this many files
+    default: '2500'
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        OUT: ${{ inputs.out }}
+        THEME: ${{ inputs.theme }}
+        MAX_FILES: ${{ inputs.max-files }}
+        ACTION_DIR: ${{ github.action_path }}
+      run: node "$ACTION_DIR/bin/coresample.js" . --out "$OUT" --theme "$THEME" --max-files "$MAX_FILES"
